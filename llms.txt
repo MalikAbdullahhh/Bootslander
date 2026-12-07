@@ -1,0 +1,19 @@
+# Bootslander – Bootstrap 5 Landing Page Template (live demo)
+
+> Live demo of Bootslander, a free Bootstrap 5 landing page template by BootstrapMade for startups, apps and web agencies (HTML, CSS, JavaScript), customised and deployed by Abdullah Malik at Fluxwright.
+
+One-page landing site: hero with video lightbox, about, features, stats counters, process, portfolio gallery, testimonials, team, pricing, FAQ and a contact form that emails through the Fluxwright mail relay. Stack: Bootstrap 5.3, vanilla JS, AOS, Swiper, GLightbox, PureCounter, Bootstrap Icons. Team, testimonials, prices and address are placeholder content. Original template: Bootslander by BootstrapMade (footer credit kept). Hosted on Cloudflare Workers.
+
+## Pages
+
+- [Bootslander Bootstrap 5 landing page template – live demo + FAQ](https://bootslander.fluxwright.co/): all template sections, FAQ and working contact form
+
+## Source
+
+- [Source code on GitHub](https://github.com/MalikAbdullahhh/Bootslander)
+
+## About
+
+- Built by [Abdullah Malik](https://abdullahmalik.work), full-stack + AI developer and product designer ([GitHub](https://github.com/MalikAbdullahhh), [LinkedIn](https://www.linkedin.com/in/abdullahmalik7/))
+- Published by [Fluxwright](https://www.fluxwright.co), a digital studio for AI agents, automation, websites, web apps and mobile apps
+- Original template: [Bootslander by BootstrapMade](https://bootstrapmade.com/bootslander-free-bootstrap-landing-page-template/) ([licence](https://bootstrapmade.com/license/))
